@@ -1,6 +1,7 @@
 {
   "channels": {
     "stable": [
+      "1.10.103",
       "1.10.100",
       "1.10.98",
       "1.10.97",
@@ -49,8 +50,7 @@
       "1.8.7",
       "1.8.5",
       "1.8.2",
-      "1.8.1",
-      "1.8.0"
+      "1.8.1"
     ]
   },
   "releases": {
@@ -968,6 +968,19 @@
       "migrationSummary": [],
       "estimatedDowntimeSeconds": 0,
       "appImageTag": "ghcr.io/sharkfin-ventures/tradebook:1.10.100",
+      "postUpgradeHook": null
+    },
+    "1.10.103": {
+      "releasedAt": "2026-12-09T14:31:45.173Z",
+      "critical": false,
+      "changelog": "",
+      "minPreviousVersion": "1.9.0",
+      "maxPreviousVersion": null,
+      "hasMigrations": false,
+      "migrationRisk": "safe",
+      "migrationSummary": [],
+      "estimatedDowntimeSeconds": 0,
+      "appImageTag": "ghcr.io/sharkfin-ventures/tradebook:1.10.103",
       "postUpgradeHook": null
     }
   }
